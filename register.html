@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | Startup Confluence 2.0</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- header part -->
+
+    <header
+      class="bg-[#F9E8CC] flex flex-row justify-between items-center px-4 py-4 border-b border-b-[#ccc] capitalize lg:px-[40px] lg:py-5"
+    >
+      <!-- header left -->
+      <div class="flex items-center gap-3">
+        <figure class="w-[42px] h-[42px]">
+          <img
+            class="w-full h-full"
+            src="images/logo.png"
+            alt="united incubation logo"
+          />
+        </figure>
+        <h4 class="text-[#11213A] font-extrabold">Startup Confluence 2.0</h4>
+      </div>
+
+      <!-- header right -->
+      <nav
+        class="hidden font-semibold lg:flex lg:flex-row lg:items-center lg:gap-4.5"
+      >
+        <ul class="flex flex-wrap justify-center gap-4.5">
+          <li>
+            <a href="index.html">home</a>
+          </li>
+
+          <li>
+            <a href="schedule.html">Schedule</a>
+          </li>
+
+          <li>
+            <a href="speakers.html">Speakers</a>
+          </li>
+
+          <li>
+            <a href="gallery.html">Gallery</a>
+          </li>
+
+          <li>
+            <a href="team.html">Team</a>
+          </li>
+        </ul>
+
+        <a
+          href="register.html"
+          class="rounded-[999px] px-3.5 py-2.5 bg-[#FF6C26] text-white capitalize hover:bg-[white] hover:text-[#FF6C26] transition-[500ms]"
+        >
+          register
+        </a>
+      </nav>
+
+      <!-- menu icon -->
+      <div class="text-2xl lg:hidden">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </header>
+
+    <!-- main div -->
+
+    <main class="w-full">
+      <!-- section-1  -->
+
+      <section class="w-full border-b border-b-[#ccc] bg-[#FADCBD]">
+        <div class="max-w-[1280px] m-auto">
+          <div class="flex flex-col items-center gap-5 px-4 py-10">
+            <p
+              class="text-center uppercase font-bold tracking-widest text-[16px] text-[#28BBCB]"
+            >
+              Limited seats
+            </p>
+            <h1
+              class="uppercase text-[#11213A] text-5xl md:text-7xl lg:text-8xl font-extrabold text-center"
+            >
+              Register
+            </h1>
+          </div>
+        </div>
+      </section>
+
+      <!-- section-2  -->
+
+      <section class="w-full bg-[#FCEFD9]">
+        <div class="max-w-[720px] m-auto px-4 py-10">
+          <h2 class="text-3xl md:text-4xl font-bold mb-2">Your details</h2>
+          <p class="text-[#64748b] mb-8">Fields marked with * are required.</p>
+
+          <form class="flex flex-col gap-6">
+            <div>
+              <label for="fullname" class="block font-semibold mb-2"
+                >Full name *</label
+              >
+              <input
+                type="text"
+                placeholder="Enter your name"
+                required
+                class="w-full border border-[#ccc] rounded-xl bg-[#FFF6E6] px-4 py-3 focus:outline-none"
+              />
+            </div>
+
+            <div>
+              <label for="email" class="block font-semibold mb-2"
+                >Email address *</label
+              >
+              <input
+                type="email"
+                placeholder="Enter your email"
+                required
+                class="w-full border border-[#ccc] rounded-xl bg-[#FFF6E6] px-4 py-3 focus:outline-none"
+              />
+            </div>
+
+            <div>
+              <label for="phone" class="block font-semibold mb-2"
+                >Phone number</label
+              >
+              <input
+                type="tel"
+                placeholder="Enter your phone number"
+                class="w-full border border-[#ccc] rounded-xl bg-[#FFF6E6] px-4 py-3 focus:outline-none"
+              />
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <legend class="font-semibold mb-2">Ticket type *</legend>
+              <div
+                class="flex items-center gap-3 border border-[#ccc] rounded-2xl bg-[#FFF6E6] p-4"
+              >
+                <input type="radio" value="visitor" name="ticket" required />
+                <label for="ticket-visitor" class="font-semibold"
+                  >Visitor – Free</label
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 border border-[#ccc] rounded-2xl bg-[#FFF6E6] p-4"
+              >
+                <input type="radio" value="startup" name="ticket" required />
+                <label for="ticket-startup" class="font-semibold"
+                  >Startup / Exhibitor – ₹499</label
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 border border-[#ccc] rounded-2xl bg-[#FFF6E6] p-4"
+              >
+                <input
+                  type="radio"
+                  value="professional"
+                  name="ticket"
+                  required
+                />
+                <label for="ticket-professional" class="font-semibold"
+                  >Investor / Professional – ₹999</label
+                >
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <input type="checkbox" required class="mt-1.5" />
+              <label for="terms">
+                I agree to the terms and conditions of Startup Confluence 2.0.
+                *</label
+              >
+            </div>
+
+            <button
+              type="submit"
+              class="px-5 py-3.5 rounded-3xl bg-[#FF8533] font-bold text-white capitalize md:self-start hover:bg-[white] hover:text-[#FF8533] transition duration-500"
+            >
+              register now →
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+
+    <footer class="bg-[#FFF6E6] w-full">
+      <div
+        class="max-w-[1280px] m-auto flex flex-col gap-8 px-4 py-10 md:flex-row md:justify-between md:px-10 lg:px-20"
+      >
+        <!-- div-1 -->
+
+        <div class="flex flex-col gap-3">
+          <figure class="w-[58px] h-[44px]">
+            <img
+              class="w-full h-full"
+              src="images/logo.png"
+              alt="united incubation logo"
+            />
+          </figure>
+          <h4 class="font-semibold text-xl capitalize">
+            Startup Confluence 2.0
+          </h4>
+          <p class="text-[#6B7B8F] capitalize">
+            An Initiative of United Incubation Hub
+          </p>
+        </div>
+
+        <!-- div-2 -->
+
+        <div>
+          <h4 class="font-semibold text-xl capitalize mb-3.5">contact</h4>
+          <ul class="flex flex-col gap-2.5">
+            <li>
+              <a class="text-[#6B7B8F] capitalize" href="tel:+916390903018"
+                >+91-6390903018</a
+              >
+            </li>
+            <li>
+              <a class="text-[#6B7B8F] capitalize" href="tel:+918953615232"
+                >+91-89536 15232</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-[#6B7B8F] capitalize"
+                href="mailto:startupconfluence@ugi.edu.in"
+                >startupconfluence@ugi.edu.in</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-[#6B7B8F] capitalize"
+                href="mailto:incubation@ugi.edu.in"
+                >incubation@ugi.edu.in</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- div-3 -->
+
+        <div class="md:w-[280px]">
+          <h4 class="font-semibold text-xl capitalize mb-3.5">location</h4>
+          <p class="text-[#6B7B8F] capitalize">
+            United Institute of Technology Prayagraj, Uttar Pradesh
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

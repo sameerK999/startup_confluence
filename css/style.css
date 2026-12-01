@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+}
+.shadow {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.zoom {
+  transform: scale(1);
+  transition: 500ms;
+}
+
+.zoom_outer:hover .zoom {
+  transform: scale(1.2);
+}
+
+header > nav > ul > li {
+  transition: 200ms;
+}
+
+header > nav > ul > li:hover > a {
+  color: #ff6c26;
+}

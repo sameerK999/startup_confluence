@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>startup_conlfuence_clone</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  </head>
+  <body>
+    <!-- header part -->
+
+    <header
+      class="bg-[#F9E8CC] flex flex-row justify-between items-center px-4 py-4 border-b border-b-[#ccc] capitalize lg:px-[40px] lg:py-5"
+    >
+      <!-- header left -->
+      <div class="flex items-center gap-3">
+        <figure class="w-[42px] h-[42px]">
+          <img
+            class="w-full h-full"
+            src="images/logo.png"
+            alt="united incubation logo"
+          />
+        </figure>
+        <h4 class="text-[#11213A] font-extrabold">Startup Confluence 2.0</h4>
+      </div>
+
+      <!-- header right -->
+      <nav
+        class="hidden font-semibold lg:flex lg:flex-row lg:items-center lg:gap-4.5"
+      >
+        <ul class="flex flex-wrap justify-center gap-4.5">
+          <li>
+            <a href="index.html">home</a>
+          </li>
+
+          <li>
+            <a href="schedule.html">Schedule</a>
+          </li>
+
+          <li>
+            <a href="speakers.html">Speakers</a>
+          </li>
+
+          <li>
+            <a href="gallery.html">Gallery</a>
+          </li>
+
+          <li>
+            <a href="team.html">Team</a>
+          </li>
+        </ul>
+
+        <a
+          href="register.html"
+          class=" rounded-[999px] px-3.5 py-2.5 bg-[#FF6C26] text-white capitalize hover:bg-[white] hover:text-[#FF6C26] transition duration-500"
+        >
+          register
+        </a>
+      </nav>
+
+      <!-- menu icon -->
+      <div class="text-2xl lg:hidden">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </header>
+
+    <!-- main div -->
+
+    <main class="w-full">
+      <!-- section-1 -->
+
+      <section class="w-full border-b border-b-[#ccc] bg-[#FADCBD]">
+        <div class="max-w-[1280px] m-auto">
+          <!-- section-1-upper -->
+          <div class="flex flex-col items-center gap-5 px-4 py-10">
+            <p
+              class="text-center uppercase font-bold tracking-widest text-[16px] leading-[25px]"
+            >
+              UniteD INSTITUTE OF TECHNOLOGY <br />
+              <span class="text-[#28BBCB] uppercase font-bold">presents</span>
+            </p>
+            <h1
+              class="uppercase text-[#11213A] text-5xl md:text-7xl lg:text-8xl font-extrabold text-center"
+            >
+              <span class="text-[#FF5F1F]">startup</span>
+              <span>confluence</span> <br />
+              <span class="text-[#0D5789]">2.0</span>
+            </h1>
+            <p class="text-[#748091] font-bold text-center">
+              AN INITIATIVE OF UNITED INCUBATION HUB
+            </p>
+            <!-- div calender -->
+            <div class="flex flex-wrap justify-center gap-3">
+              <div
+                class="bg-[#FFF6E6] font-semibold px-4.5 py-2.5 border rounded-3xl border-[#ccc]"
+              >
+                📅 23–24 Oct 2026
+              </div>
+              <div
+                class="bg-[#FFF6E6] font-semibold px-4.5 py-2.5 border rounded-3xl border-[#ccc]"
+              >
+                📍 UIH, Prayagraj
+              </div>
+            </div>
+            <!-- timer -->
+            <div class="flex flex-wrap justify-center gap-4">
+              <div
+                class="text-4xl font-light text-[#7C8899] bg-[#FFF6E6] px-3 py-6 rounded-3xl text-center"
+              >
+                <span class="text-[#11213A] font-bold">00</span> <br />
+                <span class="text-xl uppercase tracking-widest">days</span>
+              </div>
+              <div
+                class="text-4xl font-light text-[#7C8899] bg-[#FFF6E6] px-3.5 py-5 rounded-3xl text-center"
+              >
+                <span class="text-[#11213A] font-bold">00</span> <br />
+                <span class="text-xl uppercase tracking-widest">hrs</span>
+              </div>
+              <div
+                class="text-4xl font-light text-[#7C8899] bg-[#FFF6E6] px-3 py-6 rounded-3xl text-center"
+              >
+                <span class="text-[#11213A] font-bold">00</span> <br />
+                <span class="text-xl uppercase tracking-widest">min</span>
+              </div>
+              <div
+                class="text-4xl font-light text-[#7C8899] bg-[#FFF6E6] px-3 py-6 rounded-3xl text-center"
+              >
+                <span class="text-[#11213A] font-bold">00</span> <br />
+                <span class="text-xl uppercase tracking-widest">sec</span>
+              </div>
+            </div>
+            <!-- button -->
+            <div class="flex flex-wrap justify-center gap-4">
+              <button
+                class="px-5 py-3.5 rounded-3xl bg-[#FF8533] font-bold text-white capitalize cursor-pointer"
+              >
+                register now →
+              </button>
+              <button
+                class="px-5 py-3.5 rounded-3xl bg-[#FFF6E6] font-bold capitalize cursor-pointer"
+              >
+                explore experience
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- section-2 -->
+      <section class="w-full bg-[#FCEFD9]">
+        <div class="max-w-[1280px] m-auto px-4 md:px-10">
+          <!-- section 2 upper -->
+
+          <div class="flex flex-col gap-5 font-bold items-center pt-10 pb-5">
+            <span class="text-orange-400 uppercase tracking-wider text-xs"
+              >about</span
+            >
+            <h2 class="text-3xl md:text-5xl text-center">
+              Where Ideas Meet <br />
+              Opportunity
+            </h2>
+            <p class="max-w-[720px] text-center text-[#8A949F] font-[8px] my-5">
+              Startup Confluence 2.0 brings founders, investors, mentors,
+              students and industry leaders together for two focused days of
+              innovation, collaboration and growth.
+            </p>
+          </div>
+
+          <!-- section 2 lower -->
+
+          <div class="flex flex-wrap gap-6 justify-center pb-15 pt-8">
+            <div
+              class="inline-block text-center border border-[#ccc] rounded-3xl basis-[279px] py-7 shadow"
+            >
+              <span class="text-[46px] font-extrabold text-orange-600"
+                >1000+</span
+              >
+              <p class="capitalize mt-1.5 mb-2">attendes</p>
+            </div>
+            <div
+              class="inline-block text-center border border-[#ccc] rounded-3xl basis-[279px] py-7 shadow"
+            >
+              <span class="text-[46px] font-extrabold text-orange-600"
+                >50+</span
+              >
+              <p class="capitalize mt-1.5 mb-2">startups</p>
+            </div>
+            <div
+              class="inline-block text-center border border-[#ccc] rounded-3xl basis-[279px] py-7 shadow"
+            >
+              <span class="text-[46px] font-extrabold text-orange-600">5+</span>
+              <p class="capitalize mt-1.5 mb-2">speakers</p>
+            </div>
+            <div
+              class="inline-block text-center border border-[#ccc] rounded-3xl basis-[279px] py-7 shadow"
+            >
+              <span class="text-[46px] font-extrabold text-orange-600">2</span>
+              <p class="capitalize mt-1.5 mb-2">days</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- section 3 -->
+
+      <section class="w-full bg-[#F8EBCF]">
+        <div
+          class="max-w-[1280px] m-auto flex flex-col gap-7 items-center px-4 py-10 md:px-10"
+        >
+          <!-- section 3 uppper -->
+
+          <div class="flex flex-col gap-3.5 text-center">
+            <span class="text-orange-400 uppercase font-semibold"
+              >highlights</span
+            >
+            <h2 class="text-4xl md:text-6xl font-bold capitalize">What Awaits You</h2>
+          </div>
+
+          <!-- section 3 lower -->
+
+          <div class="flex flex-wrap justify-center gap-5">
+            <div class="basis-[276px] border border-[#ccc] shadow rounded-3xl zoom_outer">
+              <figure class="w-full h-[220px] overflow-hidden ">
+                <img
+                  class="w-full rounded-t-3xl h-full object-cover zoom"
+                  src="images/photo-1540575467063-178a50c2df87.jpeg"
+                  alt=""
+                />
+              </figure>
+              <!-- content  -->
+              <div class="px-4.5 py-6">
+                <h3 class="text-[22px] font-bold mb-2">key notes exchange</h3>
+                <p class="text-[#64748b] leading-[22px] text-[18px]">
+                  Hear from visionaries shaping the future of India's startup
+                  ecosystem.
+                </p>
+              </div>
+            </div>
+            <div class="basis-[276px] border border-[#ccc] shadow rounded-3xl zoom_outer">
+              <figure class="w-full h-[220px] overflow-hidden">
+                <img
+                  class="w-full rounded-t-3xl h-full object-cover zoom"
+                  src="images/photo-1552664730-d307ca884978.jpeg"
+                  alt=""
+                />
+              </figure>
+              <!-- content  -->
+              <div class="px-4.5 py-6">
+                <h3 class="text-[22px] font-bold mb-2">Pitching Session</h3>
+                <p class="text-[#64748b] leading-[22px] text-[18px]">
+                  Present your startup to a panel of seasoned investors and
+                  mentors.
+                </p>
+              </div>
+            </div>
+            <div class="basis-[276px] border border-[#ccc] shadow rounded-3xl zoom_outer">
+              <figure class="w-full h-[220px] overflow-hidden">
+                <img
+                  class="w-full rounded-t-3xl h-full object-cover zoom"
+                  src="images/photo-1559136555-9303baea8ebd.jpeg"
+                  alt=""
+                />
+              </figure>
+              <!-- content  -->
+              <div class="px-4.5 py-6">
+                <h3 class="text-[22px] font-bold mb-2">Startup Expo</h3>
+                <p class="text-[#64748b] leading-[22px] text-[18px]">
+                  Showcase your innovation to 1000+ attendees and investors.
+                </p>
+              </div>
+            </div>
+            <div class="basis-[276px] border border-[#ccc] shadow rounded-3xl zoom_outer">
+              <figure class="w-full h-[220px] overflow-hidden">
+                <img
+                  class="w-full rounded-t-3xl h-full object-cover zoom"
+                  src="images/photo-1492684223066-81342ee5ff30.jpeg"
+                  alt=""
+                />
+              </figure>
+              <!-- content  -->
+              <div class="px-4.5 py-6">
+                <h3 class="text-[22px] font-bold mb-2">To Be Revealed</h3>
+                <p class="text-[#64748b] leading-[22px] text-[18px]">
+                  A special surprise event is in the works. Stay tuned.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- section-4 -->
+
+      <section class="w-full bg-[#FCF1DC]">
+        <div
+          class="flex flex-col gap-7 px-4 py-10 items-center border-b-2 border-b-[#ccc]"
+        >
+          <!-- section 4 upper -->
+          <div class="text-center">
+            <span class="text-orange-400 text-xm font-semibold uppercase"
+              >purpose</span
+            >
+            <h2 class="text-3xl md:text-5xl font-bold mt-2.5">Build, Connect, Grow</h2>
+          </div>
+
+          <!-- section 4 lower -->
+          <div class="flex flex-wrap justify-center gap-5">
+            <div
+              class="px-7 py-5 border border-[#ccc] basis-[278px] rounded-2xl shadow"
+            >
+              ✓ Networking with industry leaders
+            </div>
+            <div
+              class="px-7 py-5 border border-[#ccc] basis-[278px] rounded-2xl shadow"
+            >
+              ✓ Funding opportunities for startups
+            </div>
+            <div
+              class="px-7 py-5 border border-[#ccc] basis-[278px] rounded-2xl shadow"
+            >
+              ✓ Innovation showcases and demos
+            </div>
+            <div
+              class="px-7 py-5 border border-[#ccc] basis-[278px] rounded-2xl shadow"
+            >
+              ✓ Mentorship and collaboration
+            </div>
+          </div>
+
+          <div class="flex flex-wrap justify-center gap-5">
+            <button
+              class="px-5 py-3 rounded-3xl text-white bg-[#FF8533] font-semibold capitalize cursor-pointer hover:bg-[white] hover:text-[#FF8533] transition duration-500"
+            >
+              visit schedule
+            </button>
+            <button
+              class="px-6 py-3 rounded-3xl font-semibold bg-[#FFF6E6] border border-[#ccc] capitalize cursor-pointer hover:bg-[#ccc] hover:text-[white] transition duration-500 "
+            >
+              view gallery
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- footer -->
+
+      <footer class="bg-[#FFF6E6] w-full">
+
+        <div class="max-w-[1280px] m-auto flex flex-col gap-8 px-4 py-10 md:flex-row md:justify-between md:px-10 lg:px-20" >
+
+          <!-- div-1 -->
+
+          <div class="flex flex-col gap-3" >
+            <figure class="w-[58px] h-[44px]">
+              <img class="w-full h-full" src="images/logo.png" alt="united incubation logo">
+            </figure>
+            <h4 class="font-semibold text-xl capitalize">Startup Confluence 2.0</h4>
+            <p class="text-[#6B7B8F] capitalize">An Initiative of United Incubation Hub</p>
+          </div>
+
+          <!-- div-2 -->
+
+          <div>
+            <h4 class="font-semibold text-xl capitalize mb-3.5">contact</h4>
+            <ul class="flex flex-col gap-2.5">
+              <li>
+                <a class="text-[#6B7B8F] capitalize" href="">+91-6390903018</a>
+              </li>
+              <li>
+                <a class="text-[#6B7B8F] capitalize" href="">+91-89536 15232</a>
+              </li>
+              <li>
+                <a class="text-[#6B7B8F] capitalize" href="">startupconfluence@ugi.edu.in</a>
+              </li>
+              <li>
+                <a class="text-[#6B7B8F] capitalize" href="">incubation@ugi.edu.in</a>
+              </li>
+            </ul>
+          </div>
+          
+          <!-- div-3 -->
+
+          <div class="md:w-[280px]">
+            <h4 class="font-semibold text-xl capitalize mb-3.5">location</h4>
+            <p class="text-[#6B7B8F] capitalize">United Institute of Technology Prayagraj, Uttar Pradesh</p>
+          </div>
+        </div>
+
+      </footer>
+
+      </section>
+    </main>
+  </body>
+</html>
