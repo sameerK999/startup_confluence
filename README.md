@@ -20,8 +20,24 @@ Startup Confluence 2.0 is a responsive website developed for a startup event. It
 
 ## Live Website
 
-Coming soon — Vercel deployment link will be added here.
+[Visit Startup Confluence 2.0](https://startupconfluence-five.vercel.app)
 
 ## Screenshots
 
-Screenshots of the website will be added here after deployment.
+### Home Page
+![Home Page](screenshot/home.png)
+
+### Gallery Page
+![Gallery Page](screenshot/gallery.png)
+
+### Schedule Page
+![Schedule Page](screenshot/schedule.png)
+
+### Register Page
+![Register Page](screenshot/register.png)
+
+### Speakers Page
+![Speakers Page](screenshot/speakers.png)
+
+### Organizing Team Page
+![Organizing Team Page](screenshot/organizing_team.png)
